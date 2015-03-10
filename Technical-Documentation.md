@@ -1,1 +1,1 @@
-see readme
+see Readme for technical specifcation for information on developing InPace
