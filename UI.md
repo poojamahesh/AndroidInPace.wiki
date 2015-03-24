@@ -4,3 +4,5 @@ Scavenger Hunt Flow:
 
 Settings: 
 Screens for displaying leaderboard and badges collected 
+
+![Architecture](C:\Pooja-Pace-Docs\InPace\IMG-20150320-WA0001)
