@@ -63,10 +63,10 @@ The current hardware being used is the Gimbal Beacon. Initially this beacon type
 
  
 **2.0 References**<br>
--https://gimbal.com/doc/Gimbal_SDK_for_Android.pdf
--https://manager.gimbal.com/
--http://gimbal.com/doc/android/v1/quickstart.html
--http://gimbal.com/doc/manuals/S21.html
+- https://gimbal.com/doc/Gimbal_SDK_for_Android.pdf
+- https://manager.gimbal.com/
+- http://gimbal.com/doc/android/v1/quickstart.html
+- http://gimbal.com/doc/manuals/S21.html
 
 
  
